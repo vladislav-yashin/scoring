@@ -1,0 +1,12 @@
+/.idea
+/.byebug_history
+
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+/.env
+/.env.local
+/.env.development
+/.env.test
