@@ -10,3 +10,5 @@
 /.env.local
 /.env.development
 /.env.test
+
+/__pycache__/*
